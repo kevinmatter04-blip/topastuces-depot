@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Ultimate Faceless Content Prompt Pack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  @page { size: Letter; margin: 0.55in 0.6in 0.65in 0.6in; }
+  @page:first { margin: 0; }
+
+  :root {
+    --ink: #1c1b19;
+    --muted: #6b665e;
+    --paper: #ffffff;
+    --card: #fbf9f6;
+    --line: #e4ddd2;
+    --gold: #b08d57;
+    --cat1: #2b2622;   /* dark aesthetic */
+    --cat2: #8a6d4f;   /* cozy workspace */
+    --cat3: #2f4a52;   /* cinematic teal */
+    --cat4: #4f5d4a;   /* clean editorial sage */
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0; color: var(--ink); background: var(--paper);
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-size: 10.5pt; line-height: 1.5;
+  }
+  h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; font-weight: 700; margin: 0; }
+  .page { page-break-after: always; break-after: page; }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .eyebrow { font-size: 8pt; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+
+  /* ---------- COVER ---------- */
+  .cover {
+    height: 11in; width: 8.5in; background: var(--cat1); color: #f3ede4;
+    display: flex; flex-direction: column; justify-content: space-between; padding: 0.9in 0.85in;
+    position: relative; overflow: hidden;
+  }
+  .cover::before {
+    content: ""; position: absolute; right: -1.6in; top: 1.4in; width: 5.2in; height: 8.6in;
+    border: 1px solid rgba(176,141,87,.45); border-radius: 2.6in;
+  }
+  .cover::after {
+    content: ""; position: absolute; right: -0.9in; top: 2.1in; width: 3.8in; height: 7.2in;
+    background: linear-gradient(180deg, rgba(176,141,87,.28), rgba(176,141,87,0)); border-radius: 1.9in;
+  }
+  .cover .brand { font-size: 9pt; letter-spacing: .3em; text-transform: uppercase; color: var(--gold); z-index: 1; }
+  .cover h1 { font-size: 44pt; line-height: 1.05; max-width: 5.6in; z-index: 1; }
+  .cover h1 em { color: var(--gold); font-style: italic; font-weight: 500; }
+  .cover .sub { font-size: 14pt; color: #d8cfc2; max-width: 5in; margin-top: .3in; z-index: 1; }
+  .cover .badges { display: flex; gap: 10px; flex-wrap: wrap; z-index: 1; }
+  .cover .badge { border: 1px solid rgba(243,237,228,.35); border-radius: 999px; padding: 6px 14px; font-size: 9pt; }
+  .cover .phone {
+    position: absolute; right: 0.9in; bottom: 1.55in; width: 1.55in; height: 2.75in; border-radius: 22px;
+    border: 2px solid rgba(243,237,228,.6); z-index: 1;
+    display: flex; align-items: center; justify-content: center; font-size: 9pt; letter-spacing: .2em; color: var(--gold);
+  }
+
+  /* ---------- GENERIC CONTENT PAGES ---------- */
+  .section-title { font-size: 26pt; margin: 6px 0 4px; }
+  .lead { color: var(--muted); font-size: 11pt; margin: 0 0 22px; max-width: 6.4in; }
+
+  .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; }
+  .step .num { font-family: "Playfair Display", Georgia, serif; font-size: 28pt; color: var(--gold); line-height: 1; }
+  .step h3 { font-size: 13pt; margin: 6px 0 6px; }
+  .step p { margin: 0; color: #3b3833; font-size: 9.8pt; }
+
+  .tip-box { margin-top: 18px; background: #efe7db; border-radius: 14px; padding: 16px 18px; font-size: 9.8pt; }
+  .tip-box b { color: var(--cat1); }
+
+  table.vars { width: 100%; border-collapse: collapse; margin-top: 8px; background: var(--card); border-radius: 12px; overflow: hidden; font-size: 9.5pt; }
+  table.vars th, table.vars td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.vars th { background: var(--cat1); color: #f3ede4; font-weight: 600; font-size: 8.5pt; letter-spacing: .08em; text-transform: uppercase; }
+  code, .var, .prompt { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+  code, .var { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 8.8pt; }
+  .var { background: #efe7db; padding: 1px 5px; border-radius: 4px; white-space: nowrap; }
+
+  /* ---------- TABLE OF CONTENTS ---------- */
+  .toc { list-style: none; padding: 0; margin: 10px 0 0; }
+  .toc li { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12pt; }
+  .toc .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; transform: translateY(1px); }
+  .toc .count { margin-left: auto; color: var(--muted); font-size: 9.5pt; }
+
+  /* ---------- CATEGORY OPENER ---------- */
+  .cat-opener { border-radius: 18px; color: #f3ede4; padding: 34px 32px; margin-bottom: 18px; }
+  .cat-opener .eyebrow { color: rgba(243,237,228,.75); }
+  .cat-opener h2 { font-size: 26pt; margin: 6px 0 8px; }
+  .cat-opener p { margin: 0; color: rgba(243,237,228,.85); max-width: 6in; }
+
+  /* ---------- PROMPT CARDS ---------- */
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px 22px 18px; margin: 0 0 14px; break-inside: avoid; page-break-inside: avoid;
+    border-top: 5px solid var(--accent, var(--gold));
+    break-before: page; page-break-before: always;
+  }
+  .prompt-list { list-style: none; padding: 0; margin: 0; }
+  .prompt-list li { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 10.5pt; }
+  .prompt-list .pid { font-family: "JetBrains Mono", monospace; font-size: 8.5pt; color: var(--muted); width: 58px; flex: none; padding-top: 2px; }
+  .prompt-list i { color: var(--muted); margin-left: auto; font-size: 9pt; text-align: right; }
+  .card-head { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+  .card-id { font-family: "JetBrains Mono", monospace; font-size: 8pt; color: #fff; background: var(--accent); padding: 2px 8px; border-radius: 999px; }
+  .card h3 { font-size: 17pt; }
+  .hook { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 14pt; margin: 4px 0 10px; color: var(--accent); }
+  .label { font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--muted); margin: 10px 0 4px; }
+  .prompt {
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 8.2pt; line-height: 1.48;
+    background: #faf8f4; border: 1px dashed #d6ccbd; border-radius: 8px; padding: 9px 11px; white-space: pre-wrap; word-wrap: break-word; margin: 0;
+  }
+  .nowrap { white-space: nowrap; }
+  .prompt + .prompt { margin-top: 6px; }
+  .audio { margin-top: 10px; font-size: 9pt; background: #f2ede5; border-radius: 8px; padding: 7px 11px; }
+  .audio b { color: var(--accent); }
+
+  /* ---------- CHEAT SHEET ---------- */
+  .hooks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hk { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; break-inside: avoid; }
+  .hk .n { font-family: "Playfair Display", Georgia, serif; color: var(--gold); font-size: 15pt; float: left; margin-right: 8px; line-height: 1; }
+  .hk b { display: block; font-size: 10pt; }
+  .hk span { color: var(--muted); font-size: 9pt; font-style: italic; }
+  .settings { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 14px; }
+  .set { background: var(--cat1); color: #f3ede4; border-radius: 12px; padding: 12px 14px; font-size: 8.8pt; }
+  .set h3 { font-size: 11.5pt; color: var(--gold); margin-bottom: 6px; }
+  .set ul { margin: 0; padding-left: 15px; }
+  .set li { margin-bottom: 3px; }
+
+  .bonus .lead { margin-bottom: 12px; }
+  .bonus .steps { gap: 8px; }
+  .bonus .step { padding: 10px 13px; }
+  .bonus .step .num { font-size: 17pt; }
+  .bonus .step h3 { font-size: 11pt; margin: 3px 0 3px; }
+  .bonus .step p { font-size: 8.8pt; }
+  .bonus .tip-box { margin-top: 9px; padding: 9px 13px; font-size: 8.8pt; }
+  .bonus .prompt { font-size: 8pt; }
+  .footer-note { margin-top: 12px; font-size: 8.5pt; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+
+<!-- ===================== COVER ===================== -->
+<section class="page cover">
+  <div class="brand">{{BRAND}} &nbsp;·&nbsp; Digital Edition</div>
+  <div>
+    <div class="eyebrow" style="margin-bottom:14px">TikTok · Instagram Reels · YouTube Shorts</div>
+    <h1>The Ultimate <em>Faceless</em> Content Prompt Pack</h1>
+    <div class="sub">60 Viral Scripts &amp; Aesthetic B-Roll Prompts — post-ready short videos without ever showing your face.</div>
+  </div>
+  <div class="phone">9 : 16</div>
+  <div class="badges">
+    <span class="badge">{{TOTAL}} script + visual prompts</span>
+    <span class="badge">4 content niches</span>
+    <span class="badge">ChatGPT · Claude</span>
+    <span class="badge">Midjourney · Flux · Gemini · Flow</span>
+  </div>
+</section>
+
+<!-- ===================== WELCOME + TOC ===================== -->
+<section class="page">
+  <div class="eyebrow">Welcome</div>
+  <h2 class="section-title">Your faceless content studio</h2>
+  <p class="lead">Each of the {{TOTAL}} entries gives you a scroll-stopping hook, a complete script prompt (Hook → Value → CTA) for ChatGPT or Claude, two matching vertical B-roll image prompts and an editing tip. Pick one, follow the 4 steps on the next page, and post a 15–30 second video in about 10 minutes.</p>
+  <ul class="toc">
+    {{TOC}}
+    <li><span class="dot" style="background:var(--gold)"></span>Bonus — Animate your visuals with a voice-over<span class="count">tested video prompt</span></li>
+    <li><span class="dot" style="background:var(--gold)"></span>Bonus — Viral Faceless Cheat Sheet<span class="count">10 hook formulas + settings</span></li>
+  </ul>
+  <div class="tip-box"><b>How to copy a prompt:</b> open this PDF on your computer, select the text inside a dashed box, copy (Ctrl/Cmd + C) and paste it into your AI tool. Prefer raw text? Every prompt is also included in the <code>prompts.json</code> file of your download.</div>
+  <h3 style="font-size:15pt;margin:14px 0 4px">The variables, explained</h3>
+  <table class="vars">
+    <tr><th>Variable</th><th>Replace with</th><th>Example</th></tr>
+    <tr><td><span class="var">[NICHE]</span></td><td>The topic of your account</td><td>personal finance for students</td></tr>
+    <tr><td><span class="var">[TARGET_AUDIENCE]</span></td><td>Who you're talking to</td><td>busy moms in their 30s</td></tr>
+    <tr><td><span class="var">[MAIN_BENEFIT]</span></td><td>The result your audience wants</td><td>more energy and focus</td></tr>
+    <tr><td><span class="var">[PLATFORM]</span></td><td>Where you'll post</td><td>TikTok</td></tr>
+    <tr><td><span class="var">[COLOR_PALETTE]</span></td><td>2–4 colors for consistent visuals</td><td>black, warm beige, muted gold</td></tr>
+    <tr><td><span class="var">[HABIT]</span>, <span class="var">[TOPIC]</span>, <span class="var">[TOOL_1]</span>…</td><td>Entry-specific details (explained in the prompt)</td><td>reading, budgeting, Notion</td></tr>
+    <tr><td><span class="var">[MONTHLY_INCOME]</span>, <span class="var">[DAILY_AMOUNT]</span>…</td><td>Numbers used for money examples</td><td>$3,000 · $5 · 7</td></tr>
+  </table>
+</section>
+
+<!-- ===================== QUICK START ===================== -->
+<section class="page">
+  <div class="eyebrow">Quick Start Guide</div>
+  <h2 class="section-title">From idea to posted video in 4 steps</h2>
+  <p class="lead">This workflow uses free plans of every tool. Your first video may take 20 minutes; by the fifth one you'll be under 10.</p>
+  <div class="steps">
+    <div class="step"><div class="num">01</div><h3>Choose your hook</h3><p>Browse the category that fits your account and pick an entry. The <b>viral hook</b> is the text you show on screen during the first 3 seconds — it decides if people keep watching.</p></div>
+    <div class="step"><div class="num">02</div><h3>Generate the script</h3><p>Copy the <b>script prompt</b>, replace every <span class="var">[VARIABLE]</span> with your own info, and paste it into ChatGPT or Claude. You get a timed voice-over table, alternative hooks and a caption with hashtags.</p></div>
+    <div class="step"><div class="num">03</div><h3>Generate the 9:16 visuals</h3><p>Paste the two <b>B-roll prompts</b> into Midjourney, Flux, Gemini or Google Flow. Replace <span class="var">[COLOR_PALETTE]</span> with your brand colors. Make 2–4 variations of each to get 6–8 clips. Animate them (image-to-video) for extra motion.</p></div>
+    <div class="step"><div class="num">04</div><h3>Edit in CapCut</h3><p>Record the voice-over (or use a text-to-speech voice), drop in your visuals, cut on every sentence, add auto-captions and follow the <b>audio &amp; pacing tip</b>. Export in 1080×1920 and post.</p></div>
+  </div>
+  <div class="tip-box"><b>Using Flux, Gemini or Google Flow?</b> Delete the Midjourney parameters at the end of the visual prompts (<code>--ar 9:16 --style raw</code>) and select the vertical / 9:16 format in the tool's settings instead.</div>
+  <div class="tip-box"><b>Script too long?</b> AI tools tend to write a little more than asked. Reply <i>"Shorten it to [X] words, keep the same structure"</i>, or speed the voice-over up to 1.1x in CapCut. Calm Mindset scripts use fewer words on purpose, to leave room for pauses.</div>
+
+</section>
+
+<!-- ===================== PROMPTS BY CATEGORY ===================== -->
+{{CATEGORY_SECTIONS}}
+
+<!-- ===================== BONUS: ANIMATE WITH VOICE ===================== -->
+<section class="page bonus">
+  <div class="eyebrow">Bonus</div>
+  <h2 class="section-title">Animate your visuals with a voice-over</h2>
+  <p class="lead">Turn one B-roll image into an 8-second clip with motion, a narrator and music, in one step. Use it for your hook: the first seconds of your video. Works with image-to-video tools that create sound, such as the Gemini app (Video mode) or Google Flow.</p>
+  <div class="label">Copy this prompt, upload your image, replace the [VARIABLES]</div>
+<pre class="prompt">Animate this image into a vertical 9:16 video of 8 seconds, starting exactly on the supplied image.
+One action: [ONE_SUBTLE_MOVEMENT].
+Camera: a slow, straight push-in of about 10% toward [MAIN_OBJECT] over the whole shot.
+Look: [CATEGORY_STYLE].
+Audio: an off-screen narrator, nobody on screen. [VOICE_TYPE] speaking [LANGUAGE]. Exact lines:
+"[HOOK]" Then a one-second pause, then: "[LINE_2]"
+Under the voice: [MUSIC_STYLE] at low volume. No other sounds.
+Constraints: single continuous shot, no cuts, no people, no faces, no captions, no subtitles, no on-screen text, no watermark. The [OBJECT_1], the [OBJECT_2] and the [OBJECT_3] stay the same objects in the same places from the first frame to the last.</pre>
+  <div class="steps" style="margin-top:14px">
+    <div class="step"><div class="num">01</div><h3>One action only</h3><p>One small movement (a flickering light, steam rising, a page turning). Several actions in 8 seconds make objects melt or appear from nowhere.</p></div>
+    <div class="step"><div class="num">02</div><h3>A camera move with a size</h3><p>"A slow push-in of about 10%" works. "Cinematic camera movement" doesn't. Push in rather than circle around objects.</p></div>
+    <div class="step"><div class="num">03</div><h3>Name the objects to keep</h3><p>End with the objects that must not change, using the same words as above. This is what keeps the cup a cup from the first frame to the last.</p></div>
+    <div class="step"><div class="num">04</div><h3>Short lines</h3><p>8 seconds = about 15–18 spoken words. Use the entry's viral hook plus one short line from your script. Put the exact words in quotes.</p></div>
+  </div>
+  <div class="tip-box"><b>Tested example (entry CAT1-07):</b> <i>[ONE_SUBTLE_MOVEMENT]</i> = the warm lamp light flickers very gently · <i>[MAIN_OBJECT]</i> = the bedside lamp · <i>[VOICE_TYPE]</i> = deep, calm, slow male voice, like a mentor · <i>[HOOK]</i> = "Your evenings are stealing your mornings." · <i>[LINE_2]</i> = "A great morning starts the night before." · <i>[MUSIC_STYLE]</i> = soft lo-fi piano with a light vinyl crackle. Result of our test (run with the lines in French, the harder case): every word spoken exactly, smooth camera, no deformed objects.</div>
+  <div class="tip-box"><b>Good to know:</b> voices are most reliable in English; other languages often work well but can sound off, so generate again if needed, or ask for a silent clip and record your own voice in CapCut. Video generation may be limited or require a paid plan depending on the tool. Place the clip at the start of your edit, then continue with your other B-roll and the voice-over.</div>
+</section>
+
+<!-- ===================== CHEAT SHEET ===================== -->
+<section class="page">
+  <div class="eyebrow">Bonus</div>
+  <h2 class="section-title">Viral Faceless Cheat Sheet</h2>
+  <p class="lead">10 hook structures that stop the scroll. Swap the words in brackets and you have an endless supply of openers.</p>
+  <div class="hooks">
+    <div class="hk"><span class="n">1</span><b>The Secret</b><span>"Nobody talks about [hidden truth about NICHE]."</span></div>
+    <div class="hk"><span class="n">2</span><b>The Mistake</b><span>"Stop doing [common habit] if you want [result]."</span></div>
+    <div class="hk"><span class="n">3</span><b>The Number List</b><span>"3 [things] that [surprising benefit] in [time]."</span></div>
+    <div class="hk"><span class="n">4</span><b>The Contrarian</b><span>"[Popular advice] is a lie. Do this instead."</span></div>
+    <div class="hk"><span class="n">5</span><b>The Curiosity Question</b><span>"Why does [everyday experience] happen?"</span></div>
+    <div class="hk"><span class="n">6</span><b>The Timeframe Promise</b><span>"Give me [time] and you won't recognize your [area]."</span></div>
+    <div class="hk"><span class="n">7</span><b>The Identity Call-Out</b><span>"If you're a [audience] who [struggle], watch this."</span></div>
+    <div class="hk"><span class="n">8</span><b>The Before / After</b><span>"I used to [bad state]. Then I tried [method]."</span></div>
+    <div class="hk"><span class="n">9</span><b>The Shocking Fact</b><span>"[Surprising fact] — and it's 100% real."</span></div>
+    <div class="hk"><span class="n">10</span><b>The Save-For-Later</b><span>"Read this when you feel [emotion]."</span></div>
+  </div>
+
+  <div class="settings">
+    <div class="set">
+      <h3>Format &amp; Export</h3>
+      <ul>
+        <li>Aspect ratio <b>9:16</b> (1080×1920)</li>
+        <li>Midjourney: <code>--ar 9:16</code></li>
+        <li>Length: 15–30 s for best completion</li>
+        <li>Hook on screen in the first 0.5 s</li>
+        <li>Keep text out of the bottom 20% and right edge (app buttons)</li>
+      </ul>
+    </div>
+    <div class="set">
+      <h3>Lighting Keywords</h3>
+      <ul>
+        <li><i>golden hour, warm window light</i> — cozy</li>
+        <li><i>low-key, chiaroscuro, rim light</i> — dark &amp; luxe</li>
+        <li><i>volumetric haze, teal and amber</i> — cinematic</li>
+        <li><i>soft diffused, bright seamless</i> — editorial</li>
+        <li><i>blue hour, candlelight</i> — calm &amp; moody</li>
+      </ul>
+    </div>
+    <div class="set">
+      <h3>Visual Keywords</h3>
+      <ul>
+        <li><i>shot on 35mm, film grain</i> — authentic</li>
+        <li><i>shallow depth of field, bokeh</i> — premium</li>
+        <li><i>top-down flat lay</i> — desks &amp; tips</li>
+        <li><i>seen from behind, hands only</i> — faceless</li>
+        <li><i>negative space at the top</i> — room for text</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tip-box"><b>Consistency trick:</b> use the same <span class="var">[COLOR_PALETTE]</span> and the same category style in every video. After 10 posts, viewers will recognize your account before they read your name.</div>
+  <p class="footer-note">© {{YEAR}} {{BRAND}}. Personal and commercial use for your own social media content is allowed. Reselling, sharing or redistributing this pack (in whole or in part) is not permitted. AI outputs vary: always review scripts and fact-check claims before posting. Nothing in this pack is financial, medical or legal advice.</p>
+</section>
+
+</body>
+</html>
