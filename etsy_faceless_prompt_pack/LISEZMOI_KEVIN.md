@@ -18,3 +18,7 @@ Fiches Etsy prêtes à copier : `etsy_listing_seo.md` (EN) et `etsy_listing_seo_
 ## Choix faits pour la version FR
 - Scripts en français, tutoiement, exemples en € (Livret A, marques distributeur…), format A4.
 - Prompts visuels B-roll gardés en anglais : Midjourney et Flux donnent de meilleurs résultats en anglais. C'est expliqué dans le guide et dans la FAQ de la fiche.
+
+## Images de test (`exemples_test/`)
+2 visuels générés avec les prompts de la fiche CAT1-07 (Nano Banana 3, 9:16), palette « charcoal black, warm amber, beige linen ».
+À utiliser pour les écrans de téléphone de tes mockups Etsy. À ne pas mettre dans le téléchargement.

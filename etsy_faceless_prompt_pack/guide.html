@@ -107,7 +107,7 @@
   .hook { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 14pt; margin: 4px 0 10px; color: var(--accent); }
   .label { font-size: 7.5pt; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--muted); margin: 10px 0 4px; }
   .prompt {
-    font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 8.4pt; line-height: 1.5;
+    font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 8.2pt; line-height: 1.48;
     background: #faf8f4; border: 1px dashed #d6ccbd; border-radius: 8px; padding: 9px 11px; white-space: pre-wrap; word-wrap: break-word; margin: 0;
   }
   .nowrap { white-space: nowrap; }
@@ -187,6 +187,7 @@
     <div class="step"><div class="num">04</div><h3>Edit in CapCut</h3><p>Record the voice-over (or use a text-to-speech voice), drop in your visuals, cut on every sentence, add auto-captions and follow the <b>audio &amp; pacing tip</b>. Export in 1080×1920 and post.</p></div>
   </div>
   <div class="tip-box"><b>Using Flux, Gemini or Google Flow?</b> Delete the Midjourney parameters at the end of the visual prompts (<code>--ar 9:16 --style raw</code>) and select the vertical / 9:16 format in the tool's settings instead.</div>
+  <div class="tip-box"><b>Script too long?</b> AI tools tend to write a little more than asked. Reply <i>"Shorten it to [X] words, keep the same structure"</i>, or speed the voice-over up to 1.1x in CapCut. Calm Mindset scripts use fewer words on purpose, to leave room for pauses.</div>
 
 </section>
 
@@ -220,13 +221,14 @@
   <div class="card-head"><span class="card-id">CAT1-01</span><h3>The 5AM Silence Rule</h3></div>
   <div class="hook">“Nobody talks about what happens at 5AM.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 62 spoken words) for a video titled "The 5AM Silence Rule", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 55 spoken words) for a video titled "The 5AM Silence Rule", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Nobody talks about what happens at 5AM." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-22s): Explain the first silent hour of the day in 3 beats: (1) no phone for 60 minutes because the first input of the day sets your mood, (2) cold water on the face and a glass of water to wake the body, (3) write ONE priority for [MAIN_BENEFIT] on paper before the world wakes up. Close with the idea that the quiet hour is where you are built.
 CTA (last 3s): Ask viewers to comment '5AM' if they will try it tomorrow.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 55 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -242,13 +244,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-02</span><h3>Discipline Beats Motivation</h3></div>
   <div class="hook">“Motivation is a liar. Here's what works instead.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "Discipline Beats Motivation", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "Discipline Beats Motivation", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Motivation is a liar. Here's what works instead." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Contrast motivation (a feeling that comes and goes) with discipline (a decision you make in advance). Give 3 concrete systems: lay out tomorrow's clothes tonight, schedule [HABIT] at a fixed time, and make the first step so small it feels silly. End with: 'You don't need to feel ready. You need to start.'
 CTA (last 3s): Tell viewers to save this for the morning they don't feel like it.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -264,13 +267,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-03</span><h3>Move in Silence</h3></div>
   <div class="hook">“Stop announcing your plans. Do this instead.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "Move in Silence", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "Move in Silence", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Stop announcing your plans. Do this instead." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Explain why talking about goals gives a fake sense of achievement (mention the research idea that announcing a goal can reduce the drive to complete it — keep it short and non-absolute). Then give 3 quiet-luxury rules: work in private, let results speak, share only when it's done. Final line: 'Let them meet the result, not the plan.'
 CTA (last 3s): Invite viewers to follow for more quiet-luxury mindset rules.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -286,13 +290,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-04</span><h3>Start Smaller Than You Think</h3></div>
   <div class="hook">“If you can't start, start smaller than this.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "Start Smaller Than You Think", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "Start Smaller Than You Think", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "If you can't start, start smaller than this." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Teach the 'tiny start' principle with [HABIT] as the example: instead of 1 hour, do 2 minutes; instead of 10 pages, read 1 page. Explain that starting is the hardest part and momentum does the rest. Give 3 examples relevant to [TARGET_AUDIENCE]. Final line: 'Small is not weak. Small is how strong begins.'
 CTA (last 3s): Ask viewers to comment the tiny habit they're starting today.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -308,13 +313,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-05</span><h3>Your Future Self Is Watching</h3></div>
   <div class="hook">“Your future self is watching you right now.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 62 spoken words) for a video titled "Your Future Self Is Watching", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 55 spoken words) for a video titled "Your Future Self Is Watching", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Your future self is watching you right now." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-22s): Write it as a short letter from the viewer's future self, 5 years from now. The future self thanks them for 3 specific choices made today related to [MAIN_BENEFIT] (e.g., the hard workout, the saved money, the skipped distraction). Emotional but restrained. Final line: 'I'm proud of you. Keep going.'
 CTA (last 3s): Ask viewers to share this with someone who needs it today.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 55 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -330,13 +336,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-06</span><h3>30 Days of Monk Mode</h3></div>
   <div class="hook">“What 30 days of monk mode does to your brain.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 30-second voiceover script (about 75 spoken words) for a video titled "30 Days of Monk Mode", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 30-second voiceover script (about 66 spoken words) for a video titled "30 Days of Monk Mode", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "What 30 days of monk mode does to your brain." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-27s): Describe 'monk mode' as a 30-day period of radical focus on one goal ([MAIN_BENEFIT]). Walk through week 1 (discomfort, boredom), week 2 (focus returns), week 3 (energy and clarity), week 4 (new identity). Give the 3 rules: one goal, no social media scrolling, daily deep work block. Make clear results vary by person.
 CTA (last 3s): Challenge viewers to comment 'DAY 1' and start today.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 66 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -352,13 +359,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-07</span><h3>Your Evenings Steal Your Mornings</h3></div>
   <div class="hook">“Your evenings are stealing your mornings.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 62 spoken words) for a video titled "Your Evenings Steal Your Mornings", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 55 spoken words) for a video titled "Your Evenings Steal Your Mornings", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Your evenings are stealing your mornings." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-22s): Explain that a great morning starts the night before. Give a 4-step evening routine: (1) screens off 60 minutes before bed, (2) dim warm lights, (3) write tomorrow's top 3 tasks, (4) same bedtime every night. Explain briefly why: less late stimulation, easier sleep, less morning decision fatigue.
 CTA (last 3s): Tell viewers to save this and try it for 7 nights.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 55 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -374,13 +382,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-08</span><h3>The 3 Non-Negotiables</h3></div>
   <div class="hook">“Successful people have 3 rules they never break.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "The 3 Non-Negotiables", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "The 3 Non-Negotiables", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Successful people have 3 rules they never break." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Present 3 daily non-negotiables suited to [TARGET_AUDIENCE]: (1) move your body every day, (2) one hour of focused work on [MAIN_BENEFIT] before anything else, (3) protect your sleep. For each, one line on why it matters. Final line: 'Rules create freedom.'
 CTA (last 3s): Ask viewers to comment their own non-negotiable.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -396,13 +405,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-09</span><h3>Read This When You Want to Quit</h3></div>
   <div class="hook">“Read this when you feel like giving up.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 62 spoken words) for a video titled "Read This When You Want to Quit", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 55 spoken words) for a video titled "Read This When You Want to Quit", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Read this when you feel like giving up." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-22s): Use a Stoic angle: quote Marcus Aurelius — 'The impediment to action advances action. What stands in the way becomes the way.' Explain it simply: the obstacle is part of the path. Give 3 reframes for hard days relevant to [NICHE]. End softly: 'Rest if you must. But don't quit.'
 CTA (last 3s): Ask viewers to follow for daily Stoic reminders.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 55 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -418,13 +428,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-10</span><h3>Romanticize Your Discipline</h3></div>
   <div class="hook">“Make your boring routine feel like a movie.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "Romanticize Your Discipline", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "Romanticize Your Discipline", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Make your boring routine feel like a movie." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Teach how to romanticize a disciplined life: (1) pick a 'main character' soundtrack for focus time, (2) make the ritual beautiful (nice cup, clean desk, candle), (3) dress for the role even at home, (4) document your progress quietly. Explain that when the routine feels good, you repeat it.
 CTA (last 3s): Invite viewers to save this for their next reset day.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -440,13 +451,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-11</span><h3>The Walk That Fixes Your Mind</h3></div>
   <div class="hook">“A 20-minute walk can fix more than you think.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "The Walk That Fixes Your Mind", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "The Walk That Fixes Your Mind", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "A 20-minute walk can fix more than you think." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Present the 20-minute 'no-phone walk': no podcast, no music, just walking. Give 3 benefits in simple words (clearer thinking, lower stress, better ideas) and keep claims modest. Practical tip: walk right after lunch or before a hard decision.
 CTA (last 3s): Ask viewers to take the walk today and comment 'done'.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -462,13 +474,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-12</span><h3>Chapter 1 vs Chapter 20</h3></div>
   <div class="hook">“You're comparing your chapter 1 to their chapter 20.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 50 spoken words) for a video titled "Chapter 1 vs Chapter 20", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 20-second voiceover script (about 44 spoken words) for a video titled "Chapter 1 vs Chapter 20", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "You're comparing your chapter 1 to their chapter 20." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-17s): Explain the trap of comparison on social media for [TARGET_AUDIENCE]: you see their highlight, not their years of work. Give 3 antidotes: compare only to who you were last month, mute accounts that drain you, track your own small wins. Final line: 'Write your own chapter.'
 CTA (last 3s): Ask viewers to share this with a friend who compares too much.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 44 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -484,13 +497,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-13</span><h3>The Sunday Reset Ritual</h3></div>
   <div class="hook">“Do this every Sunday and Mondays won't scare you.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 62 spoken words) for a video titled "The Sunday Reset Ritual", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 55 spoken words) for a video titled "The Sunday Reset Ritual", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Do this every Sunday and Mondays won't scare you." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-22s): Give a 5-step Sunday reset in under 60 minutes: (1) clean your space for 15 minutes, (2) review last week in 3 lines, (3) plan top 3 goals for the week, (4) prep clothes and meals, (5) one thing just for you. Make it feel calm and aesthetic, linked to [MAIN_BENEFIT].
 CTA (last 3s): Tell viewers to save this for Sunday.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 55 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -506,13 +520,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-14</span><h3>The People Who Win Can Wait</h3></div>
   <div class="hook">“The people who win can wait. Can you?”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 62 spoken words) for a video titled "The People Who Win Can Wait", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 25-second voiceover script (about 55 spoken words) for a video titled "The People Who Win Can Wait", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "The people who win can wait. Can you?" The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-22s): Introduce delayed gratification with the famous marshmallow experiment (a child could eat one treat now or wait for two). Mention in one line that later studies added nuance (environment and trust matter). Then apply it to adult life for [TARGET_AUDIENCE]: money, fitness, skills. Give 1 practical trick: the 10-minute rule before any impulse.
 CTA (last 3s): Ask viewers to comment 'I can wait' to commit.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 55 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -528,13 +543,14 @@ Output format:
   <div class="card-head"><span class="card-id">CAT1-15</span><h3>Unrecognizable in 6 Months</h3></div>
   <div class="hook">“Give me 6 months and you won't recognize yourself.”</div>
   <div class="label">Script prompt — paste into ChatGPT / Claude</div>
-  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 30-second voiceover script (about 75 spoken words) for a video titled "Unrecognizable in 6 Months", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
+  <pre class="prompt">Act as a viral short-form scriptwriter for faceless [PLATFORM] accounts in the [NICHE] niche. Write a 30-second voiceover script (about 66 spoken words) for a video titled "Unrecognizable in 6 Months", made for [TARGET_AUDIENCE] who want [MAIN_BENEFIT].
 
 HOOK (0-3s): Open with this on-screen hook, word for word or lightly adapted to [NICHE]: "Give me 6 months and you won't recognize yourself." The first spoken line must create a curiosity gap in under 10 words.
 VALUE (3-27s): Lay out a realistic 6-month transformation plan around [MAIN_BENEFIT]: Month 1-2 build the foundation (sleep, movement, one daily habit), Month 3-4 add skill (learn and practice daily), Month 5-6 compound (results become visible). Stress consistency over intensity. Final line: 'Same person. New standards.'
 CTA (last 3s): Challenge viewers to screenshot this and check back in 6 months.
 
 Style rules: Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. End lines on strong words. Leave room for 1-second pauses after key lines.
+Hard limit: 66 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -582,6 +598,7 @@ VALUE (3-27s): Present 3 realistic zero-budget side hustles adapted to [TARGET_A
 CTA (last 3s): Ask viewers to comment which one they'll try first.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 75 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -604,6 +621,7 @@ VALUE (3-22s): Teach the 90-minute deep work block: (1) choose one task linked t
 CTA (last 3s): Tell viewers to save this and try one block tomorrow.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -626,6 +644,7 @@ VALUE (3-22s): Explain digital products in simple words: you create a file once 
 CTA (last 3s): Invite viewers to follow for the full digital product series.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -648,6 +667,7 @@ VALUE (3-22s): Teach a 5-minute weekly time-blocking method: (1) list your 3 big
 CTA (last 3s): Ask viewers to save this for Sunday night.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -670,6 +690,7 @@ VALUE (3-22s): Explain the 50/30/20 budgeting rule with [MONTHLY_INCOME] as the 
 CTA (last 3s): Ask viewers to comment their monthly savings goal.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -692,6 +713,7 @@ VALUE (3-17s): Present the 52/17 work rhythm: 52 minutes of focus, 17 minutes of
 CTA (last 3s): Tell viewers to test it tomorrow and report back in the comments.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -714,6 +736,7 @@ VALUE (3-22s): Describe 5 desk changes that improve focus for [TARGET_AUDIENCE]:
 CTA (last 3s): Ask viewers to save this for their next desk makeover.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -736,6 +759,7 @@ VALUE (3-27s): Share 3 ready-to-use AI prompts for [TARGET_AUDIENCE]: (1) 'Summa
 CTA (last 3s): Tell viewers to screenshot the prompts and follow for more.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 75 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -758,6 +782,7 @@ VALUE (3-22s): Explain the emergency fund: 3 to 6 months of essential expenses s
 CTA (last 3s): Ask viewers to follow for simple money basics.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -780,6 +805,7 @@ VALUE (3-22s): Explain compound interest with an example: [DAILY_AMOUNT] per day
 CTA (last 3s): Ask viewers to comment the habit they'd cut to invest $5 a day.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -802,6 +828,7 @@ VALUE (3-17s): Teach the 1-3-5 method: each day choose 1 big task, 3 medium task
 CTA (last 3s): Tell viewers to try it tomorrow and save the video.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -824,6 +851,7 @@ VALUE (3-27s): Lay out a batch workflow: (1) 10 minutes — pick 5 hooks, (2) 15
 CTA (last 3s): Ask viewers to follow to see the workflow in action.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 75 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -846,6 +874,7 @@ VALUE (3-22s): Teach the 4D method for email: Delete, Delegate, Do (if under 2 m
 CTA (last 3s): Tell viewers to save this for Monday morning.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -868,6 +897,7 @@ VALUE (3-17s): Explain the 'eat the frog' principle: do the hardest, most import
 CTA (last 3s): Ask viewers to comment their 'frog' for tomorrow.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -890,6 +920,7 @@ VALUE (3-27s): Explain the idea of productizing a skill: turn what you already k
 CTA (last 3s): Invite viewers to follow for the step-by-step series.
 
 Style rules: Practical, upbeat and trustworthy, like a friend who already figured it out; concrete numbers and actions. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Never promise guaranteed income: use realistic ranges, say results vary, and add 'not financial advice' when money is discussed.
+Hard limit: 75 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -937,6 +968,7 @@ VALUE (3-22s): Explain the Spotlight Effect: we overestimate how much others not
 CTA (last 3s): Ask viewers to share with someone who overthinks.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -959,6 +991,7 @@ VALUE (3-22s): Explain simply why night rumination happens: emotional memories a
 CTA (last 3s): Ask viewers to comment the time their brain wakes them up.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -981,6 +1014,7 @@ VALUE (3-22s): Tell the story of Kintsugi, the Japanese art of repairing broken 
 CTA (last 3s): Ask viewers to save this for a hard day.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1003,6 +1037,7 @@ VALUE (3-22s): Explain the Zeigarnik Effect: the story of psychologist Bluma Zei
 CTA (last 3s): End on a deliberate cliffhanger: 'And this is exactly why you'll watch part 2.' Ask to follow for part 2.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1025,6 +1060,7 @@ VALUE (3-22s): Share 3 verified facts: (1) an octopus has three hearts and blue 
 CTA (last 3s): Ask viewers to comment which one blew their mind.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1047,6 +1083,7 @@ VALUE (3-22s): Tell the story behind the Ben Franklin Effect: Franklin won over 
 CTA (last 3s): Ask viewers to follow for more psychology tricks.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1069,6 +1106,7 @@ VALUE (3-22s): Explain two ideas: (1) proportional theory — one year is 1/10 o
 CTA (last 3s): Ask viewers to comment their age and how fast this year felt.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1091,6 +1129,7 @@ VALUE (3-22s): Tell the popular bamboo parable as a story (and be honest it's a 
 CTA (last 3s): Ask viewers to share this with someone who feels stuck.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1113,6 +1152,7 @@ VALUE (3-22s): Explain the Mandela Effect: when many people share the same false
 CTA (last 3s): Ask viewers to comment a Mandela Effect that shocked them.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1135,6 +1175,7 @@ VALUE (3-22s): Explain the Pygmalion Effect: the classic school study where teac
 CTA (last 3s): Ask viewers to tag someone who always believed in them.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1157,6 +1198,7 @@ VALUE (3-22s): Explain that only a part of the seafloor is mapped in high detail
 CTA (last 3s): Ask viewers to follow for more mysteries of Earth.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1179,6 +1221,7 @@ VALUE (3-17s): Explain the 'doorway effect': research suggests walking through a
 CTA (last 3s): Ask viewers to comment the last thing they forgot.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1201,6 +1244,7 @@ VALUE (3-22s): Tell the well-known parable of the two wolves (often told as a gr
 CTA (last 3s): Ask viewers to comment which wolf they'll feed today.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1223,6 +1267,7 @@ VALUE (3-17s): Explain the Baader-Meinhof phenomenon (frequency illusion): selec
 CTA (last 3s): Ask viewers to comment when it happened to them.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1245,6 +1290,7 @@ VALUE (3-27s): Share the story of palliative care worker Bronnie Ware, who wrote
 CTA (last 3s): Ask viewers to save this and reflect on one change this week.
 
 Style rules: Mysterious, intimate storyteller voice that builds curiosity line after line and pays it off at the end. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Every fact must be accurate and verifiable: if a claim is debated, say so in one short line. Keep one open loop until the final seconds.
+Hard limit: 75 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1292,6 +1338,7 @@ VALUE (3-22s): List the 3 most common beginner mistakes in [NICHE] for [TARGET_A
 CTA (last 3s): Ask viewers to comment which mistake they're guilty of.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1314,6 +1361,7 @@ VALUE (3-22s): Teach the Feynman Technique: (1) explain the concept in simple wo
 CTA (last 3s): Tell viewers to save this before their next study session.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1336,6 +1384,7 @@ VALUE (3-22s): List 5 phrases that sound weak and what to say instead: 'Sorry to
 CTA (last 3s): Ask viewers to share with a colleague.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1358,6 +1407,7 @@ VALUE (3-22s): Teach spaced repetition in 3 steps: (1) review new information af
 CTA (last 3s): Tell viewers to save this and test it this week.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1380,6 +1430,7 @@ VALUE (3-22s): Teach 3 evidence-friendly steps: (1) keep the room cool, dark and
 CTA (last 3s): Ask viewers to comment 'tried it' tomorrow morning.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1402,6 +1453,7 @@ VALUE (3-17s): Give 3 quick tips: (1) slow down — pause instead of saying 'um'
 CTA (last 3s): Ask viewers to follow for more communication tips.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1424,6 +1476,7 @@ VALUE (3-22s): List 3 mistakes for short-form creators: (1) slow first second �
 CTA (last 3s): Tell viewers to save this before their next edit.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1446,6 +1499,7 @@ VALUE (3-27s): Explain [TOPIC] for complete beginners in [TARGET_AUDIENCE]: (1) 
 CTA (last 3s): Ask viewers to comment the next topic they want explained.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 75 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1468,6 +1522,7 @@ VALUE (3-22s): Give 3 practical tips: (1) plan 5 meals and shop with a list, (2)
 CTA (last 3s): Ask viewers to comment their best money-saving trick.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1490,6 +1545,7 @@ VALUE (3-17s): Explain why re-reading creates an illusion of knowing. Replace it
 CTA (last 3s): Tell viewers to save this for exam season.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1512,6 +1568,7 @@ VALUE (3-22s): Give 3 rules: (1) a subject line that states the action ('Approva
 CTA (last 3s): Ask viewers to follow for more work tips.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1534,6 +1591,7 @@ VALUE (3-22s): Present 3 common myths in [NICHE] and correct each with a short a
 CTA (last 3s): Ask viewers to comment a myth they want busted next.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1556,6 +1614,7 @@ VALUE (3-22s): Present 3 free all-in-one tools for [TARGET_AUDIENCE]: [TOOL_1], 
 CTA (last 3s): Ask viewers to save this and comment their favorite app.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 62 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1578,6 +1637,7 @@ VALUE (3-17s): Teach the 72-hour rule: add the item to your cart and wait 72 hou
 CTA (last 3s): Ask viewers to share this with their shopping-addict friend.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -1600,6 +1660,7 @@ VALUE (3-17s): Teach the 10/10/10 rule: how will I feel about this decision in 1
 CTA (last 3s): Ask viewers to comment the decision they're facing.
 
 Style rules: Clear, punchy teacher voice; numbered, skimmable and zero fluff. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. Each tip must be actionable today in under 5 minutes. Say every step number out loud ('Number one', 'Number two').
+Hard limit: 50 spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.

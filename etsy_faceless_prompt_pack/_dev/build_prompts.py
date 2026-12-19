@@ -14,6 +14,7 @@ CATEGORIES = {
         "name": "Aesthetic Motivation & Mindset",
         "tone": "Calm, deep and confident, spoken in the second person like a wise mentor; slow and deliberate, never shouty",
         "rule": "End lines on strong words. Leave room for 1-second pauses after key lines.",
+        "wps": 2.2,  # calm, slow voice-over: fewer words per second
         "style": "dark aesthetic, quiet luxury mood, deep shadows, soft rim light, muted earth tones and charcoal blacks, subtle film grain, shot on 35mm, shallow depth of field",
     },
     "CAT2": {
@@ -541,6 +542,7 @@ VALUE (3-{v}s): {angle}
 CTA (last 3s): {cta}
 
 Style rules: {tone}. Short sentences (max 12 words), one idea per line, no filler intro like "Hey guys", no emojis in the voiceover. {rule}
+Hard limit: {w} spoken words maximum. Count the words before answering and cut if needed.
 
 Output format:
 1. A table with columns: Time | Voiceover line | On-screen text (max 6 words) | B-roll shot idea.
@@ -560,7 +562,7 @@ def build():
                 "title": title,
                 "viral_hook": hook,
                 "script_prompt": SCRIPT_TEMPLATE.format(
-                    d=d, w=round(d * 2.5), title=title, hook=hook, v=d - 3,
+                    d=d, w=round(d * cat.get("wps", 2.5)), title=title, hook=hook, v=d - 3,
                     angle=angle, cta=cta, tone=cat["tone"], rule=cat["rule"],
                 ),
                 "visual_broll_prompts": [VISUAL_TEMPLATE.format(scene=s, style=cat["style"]) for s in scenes],

@@ -423,6 +423,7 @@ VALEUR (3-{v} s) : {angle}
 APPEL À L'ACTION (3 dernières s) : {cta}
 
 Règles de style : {tone}. Tutoie le spectateur. Phrases courtes (12 mots max), une idée par ligne, pas d'intro inutile du type « Salut tout le monde », pas d'emojis dans la voix-off. {rule}
+Limite stricte : {w} mots prononcés maximum. Compte les mots avant de répondre et coupe si besoin.
 
 Format de réponse :
 1. Un tableau avec les colonnes : Temps | Texte voix-off | Texte à l'écran (6 mots max) | Idée de plan B-roll.
@@ -450,7 +451,7 @@ def build():
                 "title": title,
                 "viral_hook": hook,
                 "script_prompt": SCRIPT_TEMPLATE.format(
-                    d=d, w=round(d * 2.5), title=title, hook=hook, v=d - 3,
+                    d=d, w=round(d * CAT_EN[cat_id].get("wps", 2.5)), title=title, hook=hook, v=d - 3,
                     angle=angle, cta=cta, tone=cat["tone"], rule=cat["rule"],
                 ),
                 "visual_broll_prompts": visuals,
