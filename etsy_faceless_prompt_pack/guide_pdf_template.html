@@ -80,7 +80,7 @@
 
   /* ---------- TABLE OF CONTENTS ---------- */
   .toc { list-style: none; padding: 0; margin: 10px 0 0; }
-  .toc li { display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 12pt; }
+  .toc li { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12pt; }
   .toc .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; transform: translateY(1px); }
   .toc .count { margin-left: auto; color: var(--muted); font-size: 9.5pt; }
 
@@ -127,6 +127,14 @@
   .set ul { margin: 0; padding-left: 15px; }
   .set li { margin-bottom: 3px; }
 
+  .bonus .lead { margin-bottom: 12px; }
+  .bonus .steps { gap: 8px; }
+  .bonus .step { padding: 10px 13px; }
+  .bonus .step .num { font-size: 17pt; }
+  .bonus .step h3 { font-size: 11pt; margin: 3px 0 3px; }
+  .bonus .step p { font-size: 8.8pt; }
+  .bonus .tip-box { margin-top: 9px; padding: 9px 13px; font-size: 8.8pt; }
+  .bonus .prompt { font-size: 8pt; }
   .footer-note { margin-top: 12px; font-size: 8.5pt; color: var(--muted); text-align: center; }
 </style>
 </head>
@@ -156,10 +164,11 @@
   <p class="lead">Each of the {{TOTAL}} entries gives you a scroll-stopping hook, a complete script prompt (Hook → Value → CTA) for ChatGPT or Claude, two matching vertical B-roll image prompts and an editing tip. Pick one, follow the 4 steps on the next page, and post a 15–30 second video in about 10 minutes.</p>
   <ul class="toc">
     {{TOC}}
+    <li><span class="dot" style="background:var(--gold)"></span>Bonus — Animate your visuals with a voice-over<span class="count">tested video prompt</span></li>
     <li><span class="dot" style="background:var(--gold)"></span>Bonus — Viral Faceless Cheat Sheet<span class="count">10 hook formulas + settings</span></li>
   </ul>
   <div class="tip-box"><b>How to copy a prompt:</b> open this PDF on your computer, select the text inside a dashed box, copy (Ctrl/Cmd + C) and paste it into your AI tool. Prefer raw text? Every prompt is also included in the <code>prompts.json</code> file of your download.</div>
-  <h3 style="font-size:15pt;margin:22px 0 4px">The variables, explained</h3>
+  <h3 style="font-size:15pt;margin:14px 0 4px">The variables, explained</h3>
   <table class="vars">
     <tr><th>Variable</th><th>Replace with</th><th>Example</th></tr>
     <tr><td><span class="var">[NICHE]</span></td><td>The topic of your account</td><td>personal finance for students</td></tr>
@@ -190,6 +199,30 @@
 
 <!-- ===================== PROMPTS BY CATEGORY ===================== -->
 {{CATEGORY_SECTIONS}}
+
+<!-- ===================== BONUS: ANIMATE WITH VOICE ===================== -->
+<section class="page bonus">
+  <div class="eyebrow">Bonus</div>
+  <h2 class="section-title">Animate your visuals with a voice-over</h2>
+  <p class="lead">Turn one B-roll image into an 8-second clip with motion, a narrator and music, in one step. Use it for your hook: the first seconds of your video. Works with image-to-video tools that create sound, such as the Gemini app (Video mode) or Google Flow.</p>
+  <div class="label">Copy this prompt, upload your image, replace the [VARIABLES]</div>
+<pre class="prompt">Animate this image into a vertical 9:16 video of 8 seconds, starting exactly on the supplied image.
+One action: [ONE_SUBTLE_MOVEMENT].
+Camera: a slow, straight push-in of about 10% toward [MAIN_OBJECT] over the whole shot.
+Look: [CATEGORY_STYLE].
+Audio: an off-screen narrator, nobody on screen. [VOICE_TYPE] speaking [LANGUAGE]. Exact lines:
+"[HOOK]" Then a one-second pause, then: "[LINE_2]"
+Under the voice: [MUSIC_STYLE] at low volume. No other sounds.
+Constraints: single continuous shot, no cuts, no people, no faces, no captions, no subtitles, no on-screen text, no watermark. The [OBJECT_1], the [OBJECT_2] and the [OBJECT_3] stay the same objects in the same places from the first frame to the last.</pre>
+  <div class="steps" style="margin-top:14px">
+    <div class="step"><div class="num">01</div><h3>One action only</h3><p>One small movement (a flickering light, steam rising, a page turning). Several actions in 8 seconds make objects melt or appear from nowhere.</p></div>
+    <div class="step"><div class="num">02</div><h3>A camera move with a size</h3><p>"A slow push-in of about 10%" works. "Cinematic camera movement" doesn't. Push in rather than circle around objects.</p></div>
+    <div class="step"><div class="num">03</div><h3>Name the objects to keep</h3><p>End with the objects that must not change, using the same words as above. This is what keeps the cup a cup from the first frame to the last.</p></div>
+    <div class="step"><div class="num">04</div><h3>Short lines</h3><p>8 seconds = about 15–18 spoken words. Use the entry's viral hook plus one short line from your script. Put the exact words in quotes.</p></div>
+  </div>
+  <div class="tip-box"><b>Tested example (entry CAT1-07):</b> <i>[ONE_SUBTLE_MOVEMENT]</i> = the warm lamp light flickers very gently · <i>[MAIN_OBJECT]</i> = the bedside lamp · <i>[VOICE_TYPE]</i> = deep, calm, slow male voice, like a mentor · <i>[HOOK]</i> = "Your evenings are stealing your mornings." · <i>[LINE_2]</i> = "A great morning starts the night before." · <i>[MUSIC_STYLE]</i> = soft lo-fi piano with a light vinyl crackle. Result of our test (run with the lines in French, the harder case): every word spoken exactly, smooth camera, no deformed objects.</div>
+  <div class="tip-box"><b>Good to know:</b> voices are most reliable in English; other languages often work well but can sound off, so generate again if needed, or ask for a silent clip and record your own voice in CapCut. Video generation may be limited or require a paid plan depending on the tool. Place the clip at the start of your edit, then continue with your other B-roll and the voice-over.</div>
+</section>
 
 <!-- ===================== CHEAT SHEET ===================== -->
 <section class="page">

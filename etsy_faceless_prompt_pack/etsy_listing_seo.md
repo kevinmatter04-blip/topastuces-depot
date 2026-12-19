@@ -34,13 +34,14 @@ Want to grow on TikTok, Instagram Reels or YouTube Shorts without showing your f
 ━━━━━━━━━━━━━━━━━━━━
 ✨ WHAT'S INCLUDED
 ━━━━━━━━━━━━━━━━━━━━
-✔ 68-page PDF guide (US Letter, clean and easy to copy from)
+✔ 69-page PDF guide (US Letter, clean and easy to copy from)
 ✔ 60 complete video prompts, each including:
    • A scroll-stopping hook for the first 3 seconds
    • A full script prompt for ChatGPT or Claude (Hook → Value → CTA, 15–30 seconds, with timed voice-over, on-screen text, 3 alternative hooks, caption and hashtags)
    • 2 detailed vertical 9:16 B-roll prompts for Midjourney, Flux, Gemini or Google Flow
    • 1 editing tip (music style, pacing, transitions)
 ✔ Quick Start Guide: the 4-step workflow (hook → script → visuals → CapCut)
+✔ Bonus: "Animate your visuals with a voice-over" — a tested prompt template to turn one image into an 8-second clip with narrator and music (Gemini, Google Flow)
 ✔ Bonus: Viral Faceless Cheat Sheet — 10 hook formulas + 9:16, lighting and visual keyword settings
 ✔ prompts.json file with every prompt in raw text (for power users and automation)
 
@@ -110,7 +111,7 @@ Thank you for visiting! ❤️ Questions? Send me a message anytime.
 | # | Image | Main text (big) | Sub-text (small) |
 |---|-------|-----------------|------------------|
 | 1 | **Cover** — PDF cover on a tablet + 3 phones showing aesthetic 9:16 visuals | **60 Viral Faceless Video Prompts** | Script + B-roll + hook for TikTok, Reels & Shorts |
-| 2 | **What's inside** — fan of 4-5 PDF pages (cover, Quick Start, a prompt card, Cheat Sheet) | **Everything You Need to Post Today** | 68-page PDF · 60 scripts · 120 B-roll prompts · Bonus cheat sheet |
+| 2 | **What's inside** — fan of 4-5 PDF pages (cover, Quick Start, a prompt card, Cheat Sheet) | **Everything You Need to Post Today** | 69-page PDF · 60 scripts · 120 B-roll prompts · Bonus cheat sheet |
 | 3 | **How it works** — 4 icons in a row | **Post in 10 Minutes** | 1. Pick a hook → 2. Generate script → 3. Create 9:16 visuals → 4. Edit in CapCut |
 | 4 | **4 styles** — grid of 4 phones, one per category style (dark luxury, cozy desk, cinematic, clean editorial) | **4 Niches. 4 Aesthetics.** | Motivation · Money & Productivity · Storytelling · Quick Tips |
 | 5 | **Zoom on a prompt card** — one card with the hook highlighted | **Copy. Paste. Go Viral-Ready.** | Works with ChatGPT · Claude · Midjourney · Flux · Gemini · Google Flow |

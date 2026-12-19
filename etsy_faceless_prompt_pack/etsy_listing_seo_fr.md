@@ -34,13 +34,14 @@ Tu veux te lancer sur TikTok, Instagram Reels ou YouTube Shorts sans montrer ton
 ━━━━━━━━━━━━━━━━━━━━
 ✨ CE QUI EST INCLUS
 ━━━━━━━━━━━━━━━━━━━━
-✔ Guide PDF de 68 pages (format A4, clair et facile à copier)
+✔ Guide PDF de 69 pages (format A4, clair et facile à copier)
 ✔ 60 prompts vidéo complets, chacun avec :
    • Une accroche qui stoppe le scroll pour les 3 premières secondes
    • Un prompt de script complet pour ChatGPT ou Claude (Accroche → Valeur → Appel à l'action, 15 à 30 secondes, avec voix-off minutée, texte à l'écran, 3 accroches alternatives, légende et hashtags) — le script est écrit en français
    • 2 prompts B-roll verticaux 9:16 détaillés pour Midjourney, Flux, Gemini ou Google Flow
    • 1 conseil de montage (style de musique, rythme, transitions)
 ✔ Guide de démarrage rapide : le workflow en 4 étapes (accroche → script → visuels → CapCut)
+✔ Bonus : « Anime tes visuels avec une voix-off » — un modèle de prompt testé pour transformer une image en clip de 8 secondes avec narrateur en français et musique (Gemini, Google Flow)
 ✔ Bonus : Antisèche Faceless Virale — 10 formules d'accroche + réglages 9:16, lumière et mots-clés visuels
 ✔ Fichier prompts_fr.json avec tous les prompts en texte brut (pour les utilisateurs avancés et l'automatisation)
 
@@ -112,7 +113,7 @@ Merci de ta visite ! ❤️ Une question ? Envoie-moi un message quand tu veux.
 | # | Image | Texte principal (gros) | Sous-texte (petit) |
 |---|-------|------------------------|--------------------|
 | 1 | **Couverture** — couverture du PDF sur une tablette + 3 téléphones avec des visuels 9:16 esthétiques | **60 Prompts Vidéo Faceless en Français** | Script + B-roll + accroche pour TikTok, Reels & Shorts |
-| 2 | **Contenu** — éventail de 4-5 pages du PDF (couverture, démarrage rapide, une fiche prompt, antisèche) | **Tout pour publier dès aujourd'hui** | PDF 68 pages · 60 scripts · 120 prompts B-roll · Antisèche bonus |
+| 2 | **Contenu** — éventail de 4-5 pages du PDF (couverture, démarrage rapide, une fiche prompt, antisèche) | **Tout pour publier dès aujourd'hui** | PDF 69 pages · 60 scripts · 120 prompts B-roll · Antisèche bonus |
 | 3 | **Comment ça marche** — 4 icônes alignées | **Une vidéo en 10 minutes** | 1. Choisis l'accroche → 2. Génère le script → 3. Crée les visuels 9:16 → 4. Monte dans CapCut |
 | 4 | **4 styles** — grille de 4 téléphones, un par style de catégorie (luxe sombre, bureau cosy, cinéma, éditorial épuré) | **4 niches. 4 esthétiques.** | Motivation · Argent & Productivité · Storytelling · Astuces rapides |
 | 5 | **Zoom sur une fiche** — une fiche avec l'accroche mise en avant | **Copie. Colle. Publie.** | Compatible ChatGPT · Claude · Midjourney · Flux · Gemini · Google Flow |

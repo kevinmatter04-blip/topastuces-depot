@@ -80,7 +80,7 @@
 
   /* ---------- TABLE OF CONTENTS ---------- */
   .toc { list-style: none; padding: 0; margin: 10px 0 0; }
-  .toc li { display: flex; align-items: baseline; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 12pt; }
+  .toc li { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 12pt; }
   .toc .dot { width: 12px; height: 12px; border-radius: 50%; flex: none; transform: translateY(1px); }
   .toc .count { margin-left: auto; color: var(--muted); font-size: 9.5pt; }
 
@@ -127,6 +127,14 @@
   .set ul { margin: 0; padding-left: 15px; }
   .set li { margin-bottom: 3px; }
 
+  .bonus .lead { margin-bottom: 12px; }
+  .bonus .steps { gap: 8px; }
+  .bonus .step { padding: 10px 13px; }
+  .bonus .step .num { font-size: 17pt; }
+  .bonus .step h3 { font-size: 11pt; margin: 3px 0 3px; }
+  .bonus .step p { font-size: 8.8pt; }
+  .bonus .tip-box { margin-top: 9px; padding: 9px 13px; font-size: 8.8pt; }
+  .bonus .prompt { font-size: 8pt; }
   .footer-note { margin-top: 12px; font-size: 8.5pt; color: var(--muted); text-align: center; }
 </style>
 </head>
@@ -156,10 +164,11 @@
   <p class="lead">Chacune des {{TOTAL}} fiches te donne une accroche qui stoppe le scroll, un prompt de script complet (Accroche → Valeur → Appel à l'action) pour ChatGPT ou Claude, deux prompts d'images B-roll verticales assortis et un conseil de montage. Choisis-en une, suis les 4 étapes de la page suivante, et publie une vidéo de 15 à 30 secondes en 10 minutes environ.</p>
   <ul class="toc">
     {{TOC}}
+    <li><span class="dot" style="background:var(--gold)"></span>Bonus — Anime tes visuels avec une voix-off<span class="count">prompt vidéo testé</span></li>
     <li><span class="dot" style="background:var(--gold)"></span>Bonus — Antisèche Faceless Virale<span class="count">10 formules d'accroche + réglages</span></li>
   </ul>
   <div class="tip-box"><b>Copier un prompt :</b> ouvre ce PDF sur ton ordinateur, sélectionne le texte dans un cadre en pointillés, copie (Ctrl/Cmd + C) et colle-le dans ton outil IA. Tous les prompts sont aussi dans le fichier <code>prompts_fr.json</code> de ton téléchargement.</div>
-  <h3 style="font-size:15pt;margin:22px 0 4px">Les variables, expliquées</h3>
+  <h3 style="font-size:15pt;margin:14px 0 4px">Les variables, expliquées</h3>
   <table class="vars">
     <tr><th>Variable</th><th>À remplacer par</th><th>Exemple</th></tr>
     <tr><td><span class="var">[NICHE]</span></td><td>Le thème de ton compte</td><td>finances perso pour étudiants</td></tr>
@@ -190,6 +199,31 @@
 
 <!-- ===================== PROMPTS PAR CATÉGORIE ===================== -->
 {{CATEGORY_SECTIONS}}
+
+<!-- ===================== BONUS : ANIMER AVEC VOIX ===================== -->
+<section class="page bonus">
+  <div class="eyebrow">Bonus</div>
+  <h2 class="section-title">Anime tes visuels avec une voix-off</h2>
+  <p class="lead">Transforme une image B-roll en clip de 8 secondes avec mouvement, narrateur et musique, en une seule étape. Idéal pour ton accroche, les premières secondes de ta vidéo. Fonctionne avec les outils image vers vidéo qui génèrent le son, comme l'appli Gemini (mode Vidéo) ou Google Flow.</p>
+  <div class="label">Copie ce prompt, ajoute ton image, remplace les [VARIABLES]</div>
+<pre class="prompt">Animate this image into a vertical 9:16 video of 8 seconds, starting exactly on the supplied image.
+One action: [MOUVEMENT_DISCRET].
+Camera: a slow, straight push-in of about 10% toward [OBJET_PRINCIPAL] over the whole shot.
+Look: [STYLE_CATEGORIE].
+Audio: an off-screen narrator, nobody on screen. [TYPE_DE_VOIX] speaking French. Exact lines, in French:
+"[ACCROCHE]" Then a one-second pause, then: "[PHRASE_2]"
+Under the voice: [STYLE_MUSIQUE] at low volume. No other sounds.
+Constraints: single continuous shot, no cuts, no people, no faces, no captions, no subtitles, no on-screen text, no watermark. The [OBJET_1], the [OBJET_2] and the [OBJET_3] stay the same objects in the same places from the first frame to the last.</pre>
+  <div class="steps" style="margin-top:14px">
+    <div class="step"><div class="num">01</div><h3>Une seule action</h3><p>Un petit mouvement (une lumière qui vacille, de la vapeur, une page qui tourne). Plusieurs actions en 8 secondes font fondre ou apparaître des objets.</p></div>
+    <div class="step"><div class="num">02</div><h3>Un mouvement de caméra chiffré</h3><p>« A slow push-in of about 10% » fonctionne. « Mouvement de caméra cinématique » non. Avance vers les objets plutôt que de tourner autour.</p></div>
+    <div class="step"><div class="num">03</div><h3>Nomme les objets à garder</h3><p>Termine par les objets qui ne doivent pas changer, avec les mêmes mots qu'au-dessus. C'est ce qui garde la tasse identique de la première à la dernière image.</p></div>
+    <div class="step"><div class="num">04</div><h3>Des phrases courtes</h3><p>8 secondes = environ 15 à 18 mots prononcés. Prends l'accroche de la fiche plus une phrase courte de ton script, entre guillemets, en français.</p></div>
+  </div>
+  <div class="tip-box"><b>Pourquoi le prompt est en anglais ?</b> Comme pour les prompts B-roll, les IA vidéo suivent mieux les consignes en anglais. Seules tes phrases entre guillemets sont en français, et c'est en français que la voix les dit. Remplis les autres variables en anglais (un traducteur suffit).</div>
+  <div class="tip-box"><b>Exemple testé (fiche CAT1-07) :</b> <i>[MOUVEMENT_DISCRET]</i> = the warm lamp light flickers very gently · <i>[OBJET_PRINCIPAL]</i> = the bedside lamp · <i>[TYPE_DE_VOIX]</i> = deep, calm, slow male voice, like a mentor · <i>[ACCROCHE]</i> = « Tes soirées sont en train de voler tes matins. » · <i>[PHRASE_2]</i> = « Un bon matin commence la veille. » · <i>[STYLE_MUSIQUE]</i> = soft lo-fi piano with a light vinyl crackle. Résultat : chaque mot prononcé exactement en français, caméra fluide, aucun objet déformé.</div>
+  <div class="tip-box"><b>Bon à savoir :</b> les voix sont les plus fiables en anglais ; le français marche bien (testé), mais si la voix sonne bizarrement, relance, ou demande un clip sans voix et enregistre ta propre voix dans CapCut. Selon l'outil, la vidéo peut être limitée ou réservée à une offre payante. Place ce clip au début de ton montage, puis enchaîne avec tes autres B-roll et la voix-off.</div>
+</section>
 
 <!-- ===================== ANTISÈCHE ===================== -->
 <section class="page">
