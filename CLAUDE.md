@@ -52,5 +52,5 @@ Outils internes (ne jamais vendre) : `_dev/build_prompts.py` / `_dev/build_promp
 - Canva : connecteur non autorisé (mockups faits en HTML à la place).
 
 ## ⚠️ Points d'attention
-- Le travail est sur la branche `claude/affectionate-goodall-h14pya` (pas encore fusionné dans `main`).
+- Le travail vient de la branche `claude/affectionate-goodall-h14pya`, via la PR n°1 vers `main` (https://github.com/kevinmatter04-blip/topastuces-depot/pull/1). Si la PR n'est pas encore fusionnée, travailler depuis cette branche.
 - Le README décrit ce dépôt comme un « dossier de transit vidé après chaque envoi » : **ne pas vider `etsy_faceless_prompt_pack/`**, c'est la source du produit.
