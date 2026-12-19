@@ -22,3 +22,8 @@ Fiches Etsy prêtes à copier : `etsy_listing_seo.md` (EN) et `etsy_listing_seo_
 ## Images de test (`exemples_test/`)
 2 visuels générés avec les prompts de la fiche CAT1-07 (Nano Banana 3, 9:16), palette « charcoal black, warm amber, beige linen ».
 À utiliser pour les écrans de téléphone de tes mockups Etsy. À ne pas mettre dans le téléchargement.
+
+## Mockups Etsy FR (`mockups_fr/`, 3000x2250 px)
+Ordre conseillé sur la fiche : 01 couverture · 02 contenu · 03 comment ça marche · 04 quatre niches · 05 zoom fiche · 06 bonus vidéo.
+Vidéo de fiche : `exemples_test/CAT1-07_video_test.mp4`.
+Pour les refaire après une modif du PDF : rends à nouveau les pages dans `_dev/mockup_assets` puis `python _dev/make_mockups_fr.py`.
